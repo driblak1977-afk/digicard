@@ -1,0 +1,142 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DigiCard do Adri - Cartão Digital R$25</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box}body{background:#0a0705;color:#fff;font-family:Inter,Arial,sans-serif}
+.hero{background:radial-gradient(circle at 20% 20%,#3a2400,#0a0705 55%),linear-gradient(180deg,#1a0f00,#050303);padding:22px 14px 28px}
+.badge{display:flex;justify-content:center}.badge span{background:#000;border:1px solid #ffb800;color:#ffe600;padding:7px 12px;border-radius:99px;font-weight:900;font-size:11px;letter-spacing:2px}
+.hero-grid{max-width:1050px;margin:18px auto;display:grid;grid-template-columns:420px 1fr;gap:26px;align-items:center}
+@media(max-width:820px){.hero-grid{grid-template-columns:1fr}.phone{margin:0 auto}}
+.phone{background:#000;border:2px solid var(--cor,#d4af37);border-radius:38px;padding:10px;max-width:380px;width:100%}
+.phone-in{background:#000;border-radius:30px;padding:22px 14px 16px;text-align:center}
+.monogram{font-family:'Playfair Display',serif;font-size:72px;line-height:.7;color:var(--cor,#d4af37)}.brand{font-family:'Playfair Display',serif;font-size:26px;letter-spacing:3px;margin-top:6px}.brand small{display:block;font-size:10px;letter-spacing:6px;color:var(--cor,#d4af37);margin-top:2px}
+.profile{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:10px;margin:16px 0;text-align:left;color:#000}
+.profile img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--cor,#d4af37)}
+.profile b{font-size:14px}.profile span{font-size:10px;color:#b8860b;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.grid a,.grid button{background:linear-gradient(180deg,var(--cor2,#ffe600),var(--cor,#d4af37));border:0;border-radius:12px;padding:10px 2px;font-size:9px;font-weight:800;color:#000;text-decoration:none;display:block;cursor:pointer}
+.grid span{font-size:20px;display:block}
+.goldbar{background:linear-gradient(90deg,var(--cor2,#ffe600),var(--cor,#d4af37));color:#000;font-size:10px;font-weight:900;padding:9px;border-radius:99px;margin-top:12px}
+.right h2{font-family:'Playfair Display',serif;font-size:42px;line-height:.95}.right h2 i{font-style:normal;color:var(--cor2,#ffe600)}
+.right ul{list-style:none;margin:14px 0}.right li{font-size:13px;margin:7px 0;padding-left:26px;position:relative}.right li:before{content:'✓';position:absolute;left:0;top:0;width:18px;height:18px;background:var(--cor2,#ffe600);color:#000;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:900}
+.pricebox{background:linear-gradient(180deg,#fff,#ffe9a0);color:#000;border-radius:16px;padding:14px;text-align:center;max-width:340px;border:2px solid #ffb800}.pricebox h3{font-size:44px}.pricebox h3 span{font-size:22px}
+.somente{background:#e60000;color:#fff;font-weight:900;padding:12px;border-radius:99px;margin-top:12px;text-align:center;max-width:340px}
+.wrap{max-width:1050px;margin:18px auto;padding:0 14px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:800px){.wrap{grid-template-columns:1fr}}
+.form{background:#141010;border:1px solid #ffb80066;border-radius:20px;padding:18px}
+.form h3{color:#ffe600}.form input,.form textarea{width:100%;padding:13px;border-radius:11px;border:0;margin:6px 0;background:#fff;color:#000;font-size:14px}
+.cores{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.cores button{width:42px;height:42px;border-radius:50%;border:3px solid #fff;cursor:pointer}.cores button.ativo{outline:3px solid #ffe600}
+.btn{width:100%;border:0;padding:14px;border-radius:99px;font-weight:900;margin-top:8px;cursor:pointer}.btn-green{background:#25D366;color:#fff}.btn-white{background:#fff;color:#000}.btn-gold{background:linear-gradient(#ffe600,#ffb800);color:#000}
+#adminArea{display:none}#cartaoGerado{display:none;max-width:500px;margin:0 auto;padding:0 14px 20px;text-align:center}#cartaoGerado .linkbox{background:#fff;color:#000;padding:12px;border-radius:12px;word-break:break-all;font-size:12px;margin:10px 0}
+</style></head><body>
+<div id="tudo">
+<div class="hero"><div class="badge"><span>★ BLACK FRIDAY ★</span></div>
+<div class="hero-grid">
+<div class="phone" id="phone"><div class="phone-in">
+<div class="monogram" id="mono">A</div>
+<div class="brand" id="brandNome">ANDRÉ LUIS<small>ADVOCACIA</small></div>
+<div class="profile"><img id="pFoto" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=200&h=200&fit=crop"><div><b id="pNome">André Luis da Silva</b><br><span id="pProf">ADVOGADO OAB/SP</span></div></div>
+<div class="grid">
+<a id="bWhats" href="https://wa.me/5519998932588" target="_blank"><span>💬</span>WhatsApp</a>
+<a id="bCel" href="tel:+5519998932588" target="_blank"><span>📞</span>Celular</a>
+<a id="bEnd" href="https://www.google.com/maps/search/Louveira-SP" target="_blank"><span>📍</span>Endereço</a>
+<a id="bEmail" href="mailto:contato@exemplo.com.br" target="_blank"><span>✉️</span>E-mail</a>
+<a id="bInsta" href="https://instagram.com/digicard.doadri" target="_blank"><span>📸</span>Instagram</a>
+<button onclick="salvarContato()"><span>💾</span>Salvar Contato</button>
+<button onclick="mostrarServ()"><span>⭐</span>Serviços</button>
+<button onclick="copiarPix()"><span>💠</span>Pix</button>
+</div>
+<div class="goldbar">👆 Toque nos botões para interagir</div>
+<div id="pServ" style="text-align:left;font-size:12px;line-height:1.6;margin-top:12px;background:#ffffff10;padding:10px;border-radius:12px"></div>
+</div></div>
+<div class="right"><h2>Cartão de<br>Visita Digital<br><i>para Advogados</i></h2>
+<p style="font-size:14px;margin-top:10px">Monte seu cartão com seu nome e seus contatos.</p>
+<ul><li>Compartilhe seus contatos com um toque</li><li>Funciona em qualquer celular</li><li>Personalizado com sua identidade profissional</li><li>Acompanha Minisite e QR Code</li></ul>
+<div class="pricebox"><small>De <s>R$ 49,90</s><br>Por apenas</small><h3><span>R$</span> 25,00</h3></div>
+<div class="somente">⏰ SOMENTE HOJE!</div>
+<a href="https://wa.me/5519998932588?text=Quero%20meu%20DigiCard%20por%20R%24%2025" target="_blank" style="display:block;background:#25D366;color:#fff;text-decoration:none;text-align:center;font-weight:900;padding:14px;border-radius:99px;margin-top:12px;max-width:340px">QUERO MEU CARTÃO POR R$ 25 ↗</a>
+<p style="font-size:12px;color:#ccc;margin-top:8px">Chama no WhatsApp que eu faço pra você na hora.<br>WhatsApp 19 99893-2588</p>
+</div>
+</div></div>
+<div id="adminArea">
+<div class="wrap">
+<div class="form"><h3>✏️ MONTE SEU CARTÃO - ÁREA DO ADRIANO</h3>
+<label>🎨 ESCOLHA A COR</label>
+<div class="cores">
+<button style="background:linear-gradient(#ffe600,#b8860b)" onclick="trocarCor(this,'#d4af37','#ffe600','Dourado')"></button>
+<button style="background:linear-gradient(#00aaff,#0044ff)" onclick="trocarCor(this,'#0044ff','#00ccff','Azul Royal')"></button>
+<button style="background:linear-gradient(#00e676,#007a3d)" onclick="trocarCor(this,'#007a3d','#00e676','Verde')"></button>
+<button style="background:linear-gradient(#ff6ac1,#ff1493)" onclick="trocarCor(this,'#ff1493','#ffb6dd','Rosa')"></button>
+<button style="background:linear-gradient(#ff4444,#aa0000)" onclick="trocarCor(this,'#aa0000','#ff6a6a','Vermelho')"></button>
+<button style="background:linear-gradient(#c07aff,#5b00aa)" onclick="trocarCor(this,'#5b00aa','#c07aff','Roxo')"></button>
+<button style="background:linear-gradient(#fff,#888)" onclick="trocarCor(this,'#999','#fff','Prata')"></button>
+<button style="background:linear-gradient(#ff8a00,#ff2e00)" onclick="trocarCor(this,'#ff2e00','#ffcc00','Laranja')"></button>
+</div>
+<p id="corNome" style="font-size:12px;color:#ffe600">Cor atual: Dourado</p>
+<input id="nome" placeholder="Nome" oninput="atualizar()">
+<input id="prof" placeholder="Profissão" oninput="atualizar()">
+<input id="whats" placeholder="WhatsApp - só número" oninput="atualizar()">
+<input id="cel" placeholder="Celular" oninput="atualizar()">
+<input id="end" placeholder="Endereço" oninput="atualizar()">
+<input id="email" placeholder="E-mail" oninput="atualizar()">
+<input id="insta" placeholder="Instagram" oninput="atualizar()">
+<input id="pix" placeholder="Chave PIX" oninput="atualizar()">
+<textarea id="serv" rows="3" oninput="atualizar()">Consultoria
+Atendimento online
+Documentos</textarea>
+<label>📸 Foto do cartão</label><input type="file" id="foto" accept="image/*">
+<button class="btn btn-gold" onclick="gerarCartao()">✨ GERAR MEU CARTÃO</button>
+<p style="font-size:11px;color:#aaa;margin-top:8px;text-align:center">Ao gerar, seu cartão abre em tela cheia com seu link pra compartilhar</p>
+</div>
+<div class="form"><h3>💬 Como funciona</h3><p style="font-size:13px;line-height:1.7;margin-top:8px">Área restrita do Adriano. Só quem tem o link de admin vê esse formulário.<br><br>Visitante vê só o cartão demo + botão do WhatsApp.<br><br>Feito por Adriano • WhatsApp 19 99893-2588</p></div>
+</div>
+</div>
+</div>
+<div id="cartaoGerado">
+<h2 style="font-family:Playfair Display,serif">✅ SEU CARTÃO ESTÁ PRONTO!</h2>
+<p style="font-size:13px;margin:8px 0">SEU LINK PRA COMPARTILHAR</p>
+<p style="font-size:12px;color:#ccc">Copia esse link e manda no WhatsApp, Status, TikTok ou Instagram</p>
+<div class="linkbox" id="linkGerado"></div>
+<button class="btn btn-green" onclick="copiarLinkGerado()">📋 COPIAR MEU LINK</button>
+<button class="btn btn-white" onclick="compartilharWhats()">📤 COMPARTILHAR NO WHATSAPP</button>
+<button class="btn btn-gold" onclick="voltarEditar()">✏️ EDITAR DE NOVO</button>
+</div>
+<script>
+var COR='#d4af37', COR2='#ffe600';
+var BASE='https://driblak1977-afk.github.io/digicard/';
+var isAdmin = new URLSearchParams(location.search).get('admin')==='adriano';
+var isCard = new URLSearchParams(location.search).get('nome')!==null;
+if(isAdmin){document.getElementById('adminArea').style.display='block';}
+function trocarCor(btn,cor,cor2,nome){COR=cor;COR2=cor2;document.querySelectorAll('.cores button').forEach(b=>b.classList.remove('ativo'));btn.classList.add('ativo');document.getElementById('corNome').textContent='Cor atual: '+nome;atualizar();}
+function atualizar(){
+  var nome=document.getElementById('nome')?.value||'André Luis da Silva';
+  var prof=document.getElementById('prof')?.value||'ADVOGADO OAB/SP';
+  document.getElementById('pNome').textContent=nome;
+  document.getElementById('pProf').textContent=prof.toUpperCase();
+  document.getElementById('mono').textContent=nome.trim().charAt(0).toUpperCase();
+  var whats=((document.getElementById('whats')?.value||'').replace(/\D/g,'')||'5519998932588');
+  if(whats.length<=11) whats='55'+whats;
+  document.getElementById('bWhats').href='https://wa.me/'+whats;
+  var cel=((document.getElementById('cel')?.value||'').replace(/\D/g,'')||whats);
+  document.getElementById('bCel').href='tel:+'+cel;
+  var end=document.getElementById('end')?.value||'Louveira-SP';
+  document.getElementById('bEnd').href='https://www.google.com/maps/search/'+encodeURIComponent(end);
+  var email=document.getElementById('email')?.value||'';
+  document.getElementById('bEmail').href='mailto:'+email;
+  var insta=((document.getElementById('insta')?.value||'@adriano').replace('@',''));
+  document.getElementById('bInsta').href='https://instagram.com/'+insta;
+  var serv=document.getElementById('serv')?.value||'Consultoria\nAtendimento online\nDocumentos';
+  document.getElementById('pServ').innerHTML='<b>⭐ Serviços:</b><br>'+serv.split('\n').map(function(s){return '✅ '+s}).join('<br>');
+  var p=document.getElementById('phone'); if(p){p.style.setProperty('--cor',COR);p.style.setProperty('--cor2',COR2);}
+}
+var fotoEl=document.getElementById('foto'); if(fotoEl){fotoEl.addEventListener('change',function(e){var f=e.target.files[0];if(!f)return;document.getElementById('pFoto').src=URL.createObjectURL(f);});}
+function dadosURL(){var p=new URLSearchParams();p.set('nome',document.getElementById('nome').value||'André Luis da Silva');p.set('prof',document.getElementById('prof').value||'ADVOGADO OAB/SP');p.set('whats',document.getElementById('whats').value||'19998932588');p.set('cel',document.getElementById('cel').value||'');p.set('end',document.getElementById('end').value||'');p.set('email',document.getElementById('email').value||'');p.set('insta',document.getElementById('insta').value||'');p.set('pix',document.getElementById('pix').value||'');p.set('serv',document.getElementById('serv').value||'');p.set('cor',COR);p.set('cor2',COR2);return BASE+'?'+p.toString();}
+function gerarCartao(){var link=dadosURL();document.getElementById('tudo').style.display='none';var g=document.getElementById('cartaoGerado');g.style.display='block';document.getElementById('linkGerado').textContent=link;window.scrollTo({top:0,behavior:'smooth'});}
+function copiarLinkGerado(){var t=document.getElementById('linkGerado').textContent;try{navigator.clipboard.writeText(t);}catch(e){}prompt('Copia teu link:',t);}
+function compartilharWhats(){var t='Olha meu cartão digital: '+document.getElementById('linkGerado').textContent+' - Feito por Adriano por R$ 25 - Whats 19 99893-2588';window.open('https://wa.me/?text='+encodeURIComponent(t),'_blank');}
+function voltarEditar(){document.getElementById('cartaoGerado').style.display='none';document.getElementById('tudo').style.display='block';}
+function copiarPix(){var pix=document.getElementById('pix')?.value||'';try{navigator.clipboard.writeText(pix);}catch(e){}alert('Chave PIX copiada: '+pix);}
+function salvarContato(){var nome=document.getElementById('pNome').textContent;var cel=document.getElementById('bCel').href.replace('tel:+','');var v='BEGIN:VCARD\nVERSION:3.0\nFN:'+nome+'\nTEL:'+cel+'\nEND:VCARD';var blob=new Blob([v],{type:'text/vcard'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=nome+'.vcf';a.click();}
+function mostrarServ(){document.getElementById('pServ').scrollIntoView({behavior:'smooth'});}
+(function(){var q=new URLSearchParams(location.search);if(q.get('nome')){var n=document.getElementById('nome');if(n){n.value=q.get('nome');}var els={prof:'prof',whats:'whats',cel:'cel',end:'end',email:'email',insta:'insta',pix:'pix',serv:'serv'};for(var k in els){var el=document.getElementById(els[k]);if(el&&q.get(k)) el.value=q.get(k);}if(q.get('cor')){COR=q.get('cor');COR2=q.get('cor2')||COR;}atualizar();}})();
+atualizar();
+</script></body></html>
